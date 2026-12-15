@@ -19,5 +19,5 @@ package models.admin
 import uk.gov.hmrc.mongoFeatureToggles.model.FeatureFlagName
 
 object IgnoreHICBCCheckToggle extends FeatureFlagName {
-  override val name:        String         = "ignore-hicbc-check-toggle"
+  override val name: String = "ignore-hicbc-check-toggle"
 }
