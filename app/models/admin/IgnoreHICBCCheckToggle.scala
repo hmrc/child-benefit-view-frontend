@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 HM Revenue & Customs
+ * Copyright 2024 HM Revenue & Customs
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -18,11 +18,6 @@ package models.admin
 
 import uk.gov.hmrc.mongoFeatureToggles.model.FeatureFlagName
 
-enum FeatureFlag(val name: String) extends FeatureFlagName {
-
-  case ChangeBankAccountRedirectToPegaToggle extends FeatureFlag("change-bank-account-redirect-to-pega-toggle")
-
-  case IgnoreHICBCCheckToggle extends FeatureFlag("ignore-hicbc-check-toggle")
+object IgnoreHICBCCheckToggle extends FeatureFlagName {
+  override val name:        String         = "ignore-hicbc-check-toggle"
 }
-
-export FeatureFlag.*
