@@ -19,7 +19,5 @@ package models.admin
 import uk.gov.hmrc.mongoFeatureToggles.model.FeatureFlagName
 
 object ChangeBankAccountRedirectToPegaToggle extends FeatureFlagName {
-
-  override val name:        String         = "change-bank-account-redirect-to-pega-toggle"
-  override val description: Option[String] = Some("enable/disable redirecting change bank account to pega action")
+  override val name: String = "change-bank-account-redirect-to-pega-toggle"
 }
